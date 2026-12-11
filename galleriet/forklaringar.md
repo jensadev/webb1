@@ -8,8 +8,6 @@ Mitt galleri samlar på:
 
 ## Knappen
 
-## Raden
-
 ## Mobilen
 
 ## Sidhuvudet
