@@ -18,8 +18,6 @@ En rubrik per steg. Svara under rätt rubrik och committa efter varje steg.
 
 ## Menyn
 
-## Innehållsförteckningen
-
 ## Sidhuvudet
 
 ## Genvägen
