@@ -13,7 +13,3 @@ En rubrik per steg. Under den: svaren på Läs, fynden från Spåra och din för
 ## Personuppgifterna
 
 ## Testerna
-
-## Korridortestet
-
-## Utvärderingen
