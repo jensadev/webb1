@@ -14,7 +14,7 @@ Det gör du en gång. Alla projekten ligger redan här.
 
 | Mapp | Projektet |
 | --- | --- |
-| `index.html` | Din landningssida, som länkar till dina projekt. Den bygger du i Gutenbergs första steg |
+| `index.html` | Din landningssida, som länkar till dina projekt. Du gör den till din i Gutenbergs Skelettet |
 | `gutenberg/` | Gutenberg: En bok från Project Gutenberg som en webbplats |
 | `cv/` | CV:t: Ett CV för en karaktär, byggt från en lådskiss |
 | `galleriet/` | Galleriet: En bildsamling med kort, knappar och flexbox |
