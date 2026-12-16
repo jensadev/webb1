@@ -3,11 +3,11 @@
 Mitt kursrepo. Hela kursen ligger här, en mapp per projekt. Stegen och hjälpen finns på
 kurswebben: **[webbutveckling.jensa.dev](https://webbutveckling.jensa.dev)**.
 
-Adressen: https://ditt-namn.github.io/webb1/
+Adressen: https://ditt-namn.github.io/webbutveckling-1/
 
 ## Kom igång
 
-Forka repot, klona det och slå på GitHub Pages, som i [Kom igång i Gutenberg](https://webbutveckling.jensa.dev/gutenberg/grund/kom-igang).
+Skapa ditt eget repo ur mallen med **Use this template**, klona det och slå på GitHub Pages, som i [Kom igång i Gutenberg](https://webbutveckling.jensa.dev/gutenberg/grund/kom-igang).
 Det gör du en gång. Alla projekten ligger redan här.
 
 ## Mapparna

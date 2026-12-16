@@ -5,8 +5,8 @@ Mallen till Clickern i Webbutveckling 1. Uppgiften, stegen och hjälpen finns p�
 
 ## Kom igång
 
-Mappen ligger i ditt kursrepo, `webb1`. Spelet finns på
-`https://ditt-namn.github.io/webb1/clickern/`.
+Mappen ligger i ditt kursrepo, `webbutveckling-1`. Spelet finns på
+`https://ditt-namn.github.io/webbutveckling-1/clickern/`.
 
 ## Kravspec
 

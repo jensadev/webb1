@@ -2,7 +2,7 @@
 
 En bildsamling om något jag själv valt, byggd i kursen Webbutveckling 1.
 
-Adressen: https://ditt-namn.github.io/webb1/galleriet/
+Adressen: https://ditt-namn.github.io/webbutveckling-1/galleriet/
 
 Övningarna ligger i `ovning/`, en mapp per steg, med exempelgalleriet Svampar jag hittat. Ditt eget galleri bygger du här i `galleriet/`: `index.html`, `style.css` och dina bilder i `img/`.
 

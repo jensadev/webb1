@@ -5,8 +5,8 @@ Mappen för Slutprojektet i Webbutveckling 1. Allt om hur du arbetar står på
 
 ## Kom igång
 
-Mappen ligger i ditt kursrepo, `webb1`. Din sida finns på
-`https://ditt-namn.github.io/webb1/slutprojektet/`.
+Mappen ligger i ditt kursrepo, `webbutveckling-1`. Din sida finns på
+`https://ditt-namn.github.io/webbutveckling-1/slutprojektet/`.
 
 ## Kravspec
 

@@ -2,7 +2,7 @@
 
 Ett CV för en påhittad karaktär, byggt i kursen Webbutveckling 1.
 
-Adressen: https://ditt-namn.github.io/webb1/cv/
+Adressen: https://ditt-namn.github.io/webbutveckling-1/cv/
 
 Övningarna ligger i `ovning/`, en mapp per steg, med Hattmakarens CV. Ditt eget CV bygger du här i `cv/`. Lådskissen, fotad, ligger här som `skiss.jpg`.
 
